@@ -36,6 +36,8 @@ torchvision = { index = "pytorch-cpu" }
 
 [tool.pytest.ini_options]
 testpaths = ["tests"]
+# A sourced ROS 2 shell adds its own pytest plugins to PYTHONPATH; block them.
+addopts = "-p no:launch_ros -p no:launch_testing -p no:ament_copyright -p no:ament_flake8 -p no:ament_lint -p no:ament_pep257 -p no:ament_xmllint"
 
 [tool.ruff]
 line-length = 100
