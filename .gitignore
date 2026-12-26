@@ -1,0 +1,15 @@
+__pycache__/
+*.py[cod]
+*.egg-info/
+.venv/
+.pytest_cache/
+.ruff_cache/
+
+# data, weights and results are never committed
+data/
+outputs/
+*.pt
+*.onnx
+
+# private notes
+NOTES.local.md
